@@ -4,6 +4,8 @@ Custom deploy message:
 $ hexo deploy -m "deploy message"
 ```
 
+Remember to do a [clean refresh](http://stackoverflow.com/questions/20569394/whats-the-difference-between-f5-refresh-vs-shiftf5-chrome) after deployment.
+
 ## Reference
 - [提交信息也可以在终端中设置](http://www.liuzhixiang.com/hexo_site_cn/docs/deployment.html)
 - [How to prevent Hexo from overwriting source files in your GitHub repo](http://stevenwaters.com/2014/08/09/How-to-prevent-Hexo-from-overwriting-source-files-in-your-GitHub-repo/)
